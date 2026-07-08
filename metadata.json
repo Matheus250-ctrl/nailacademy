@@ -1,0 +1,6 @@
+{
+  "name": "Nail Academy",
+  "description": "Aprenda as técnicas mais avançadas de alongamento de unhas do absoluto zero e conquiste sua independência financeira.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
